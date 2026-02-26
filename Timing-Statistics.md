@@ -20,6 +20,7 @@ At run time, the user needs to set:
 - __ny__: number of processors along latitudes.
 
 The total number of processors used in each experiment is $nx \times ny$.
+Here, we use only one __discover__ node for each run.
 
 |   nx  |   ny  | Time (s) |
 | :---: | :---:  | ---: |
