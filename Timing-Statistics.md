@@ -50,16 +50,16 @@ At run time, the user needs to set:
 The total number of processors used in each experiment is $nx \times ny$.
 Here, we use only one __discover__ node for each run.
 
-|   nx  |   ny  | $nx \times ny$ | Time (s) |
-| :---: | :---:  | :---: | ---: |
-| 4  | 5 | 20 | 596   | 
-| 5  | 4 | 20 | 609   | 
-| 8  | 8 | 64 | 341 | 
-| 8  | 10 |  80 | 310  |
-| 10  | 8 |  80 | 327  | 
-| 8  | 12 |  96 | 297 | 
-| 12  | 8 | 96 | 279 |
-| 10  | 10 | 100 | 277  | 
+|   nx  |   ny  | $nx \times ny$ | Time (s) | Max Real Mem Used (G) |
+| :---: | :---:  | :---: | :---: | :---: |
+| 4  | 5 | 20 | 589   | 146.49 |
+| 5  | 4 | 20 | 602   | 146.52 |
+| 8  | 8 | 64 | 333 | 111.87 |
+| 8  | 10 |  80 | 308  | 124.01 |
+| 10  | 8 |  80 | 319  | 127.51 |
+| 8  | 12 |  96 | 290 | 94.44 |
+| 12  | 8 | 96 | 271 | 90.65 |
+| 10  | 10 | 100 | 270  | 93.74 |
 
 ## Observations
 
