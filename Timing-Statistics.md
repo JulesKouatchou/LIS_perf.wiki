@@ -42,7 +42,7 @@ We can assume that the code produces five (5) two-dimensional arrays.
 
 ## Timing statistics
 
-We measure the times it took to run the entire code (model integration, writing 24 HISTORY files, writing the RESTART file) for various processor decompositions.
+We measure the times it took to run the entire code (model integration, writing 24 HISTORY files) for various processor decompositions.
 At run time, the user needs to set:
 - __nx__: number of processors along longitudes.
 - __ny__: number of processors along latitudes.
@@ -52,14 +52,14 @@ Here, we use only one __discover__ node for each run.
 
 |   nx  |   ny  | $nx \times ny$ | Time (s) |
 | :---: | :---:  | :---: | ---: |
-| 4  | 5 | 20 | 627   | 
-| 5  | 4 | 20 | 628   | 
-| 8  | 8 | 64 | 363 | 
-| 8  | 10 |  80 | 367  |
-| 10  | 8 |  80 | 341  | 
-| 8  | 12 |  96 | 341 | 
-| 12  | 8 | 96 | 335 |
-| 10  | 10 | 100 | 332  | 
+| 4  | 5 | 20 | 596   | 
+| 5  | 4 | 20 | 609   | 
+| 8  | 8 | 64 | 341 | 
+| 8  | 10 |  80 | 310  |
+| 10  | 8 |  80 | 327  | 
+| 8  | 12 |  96 | 297 | 
+| 12  | 8 | 96 | 279 |
+| 10  | 10 | 100 | 277  | 
 
 ## Observations
 
