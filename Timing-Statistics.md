@@ -53,13 +53,13 @@ The total number of processors used in each experiment is $nx \times ny$.
 Here, we use only one __discover__ node for each run.
 
 |   nx  |   ny  | $nx \times ny$ | Time (s) |
-| :---: | :---:  | ---: |
+| :---: | :---:  | :---: | ---: |
 | 4  | 5 | 20 | 804   | 
 | 5  | 4 | 20 | 818   | 
 | 8  | 8 | 64 | 504 | 
 | 8  | 10 |  100 | 504  | 
 | 8  | 12 |  96 | 451 | 
-| 12 | 8 | 96 | 453 |
+| 12  | 8 | 96 | 453 |
 | 10  | 8 |  100 | 503  | 
 | 10  | 10 | 100 | 482  | 
 
