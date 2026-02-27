@@ -34,13 +34,11 @@ output (HISTORY) and restart files are written at the specified output intervals
 - Retrospective simulation running the NoahMP 4.0.1 LSM over the CONUS domain at 1km resolution (24.995 to 52.995 latitude, and −125.995 to −66.995 longitude), which contains 11, 782, 319 land grid-cells.
 - Driven by the MERRA2 meteorological forcing sources.
 - Do a one-day run with initial conditions on February 1, 2026, calling the LSM every 15 minutes and writing instantaneous outputs every hour.
-- Generate instantaneous outputs for four (4) variables:
-   - `soil moisture content` (has 4 bins/levels)
-   - `soil temperature` (has 4 bins/levels) 
-   - `average layer fraction of liquid moisture` (has 4 bins/levels) 
-   - `soil type`
+- Generate instantaneous outputs for two (2) fields:
+   - `Soil moisture content` (has 4 bins/levels)
+   - `Latent heat flux`
 
-We can assume that the code produces thirteen (13) two-dimensional arrays.
+We can assume that the code produces five (5) two-dimensional arrays.
 
 ## Timing statistics
 
@@ -54,14 +52,14 @@ Here, we use only one __discover__ node for each run.
 
 |   nx  |   ny  | $nx \times ny$ | Time (s) |
 | :---: | :---:  | :---: | ---: |
-| 4  | 5 | 20 | 804   | 
-| 5  | 4 | 20 | 818   | 
-| 8  | 8 | 64 | 504 | 
-| 8  | 10 |  100 | 504  | 
-| 8  | 12 |  96 | 451 | 
-| 12  | 8 | 96 | 453 |
-| 10  | 8 |  100 | 503  | 
-| 10  | 10 | 100 | 482  | 
+| 4  | 5 | 20 | 627   | 
+| 5  | 4 | 20 | 628   | 
+| 8  | 8 | 64 | 363 | 
+| 8  | 10 |  80 | 367  |
+| 10  | 8 |  80 | 341  | 
+| 8  | 12 |  96 | 341 | 
+| 12  | 8 | 96 | 335 |
+| 10  | 10 | 100 | 332  | 
 
 ## Observations
 
