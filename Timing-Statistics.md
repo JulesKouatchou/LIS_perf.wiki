@@ -37,8 +37,9 @@ output (HISTORY) and restart files are written at the specified output intervals
 - Generate instantaneous outputs for two (2) fields:
    - `Soil moisture content` (has 4 bins/levels)
    - `Latent heat flux`
+   - `Snow depth`
 
-We can assume that the code produces five (5) two-dimensional arrays.
+We can assume that the code produces six (6) two-dimensional arrays.
 
 ## Timing statistics
 
